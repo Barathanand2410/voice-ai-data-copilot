@@ -169,6 +169,9 @@ Examples:
 
 ---
 
+<img width="1918" height="844" alt="image" src="https://github.com/user-attachments/assets/21a1005c-16d0-4a21-bba9-fdb40280eabf" />
+
+
 # Future Enhancements
 
 - LLM integration
